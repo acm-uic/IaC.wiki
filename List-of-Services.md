@@ -1,4 +1,8 @@
 ## Currently Running
+| Name | Audience | Running on | Description | Impact | Data Locations | Backup | Dependencies |
+|------|----------|------------|-------------|--------|----------------|--------|--------------|
+| Web Server | Public | chopin | - | - | - | - | - |
+| LDAP | Public | sambaad1(Hypervisor: Sisko), sambaad2(Hypervisor: Sisko), sambaad3(Hypervisor: Deepspace-k7) | Samba LDAP - members logins | 
 * Web Server
     * Runs on: chopin
     * Impacts: Linux mirrors
