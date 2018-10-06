@@ -1,3 +1,4 @@
+## Currently Running
 * Web Server
 * Samba LDAP
 * Linux Mirror
@@ -23,3 +24,7 @@
 * TS3 Server
 * ACM API
 * Alexa ACM Skills
+
+## Past Services
+
+## Future Services
