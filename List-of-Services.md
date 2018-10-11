@@ -8,11 +8,11 @@
 | SSH server | Public | chopin |
 | NFS | | Mozart, Deepspace-k7 |
 | FOG | SysAdmins | lighthouse(Hypervisor: Deepspace-k7) | | Deepspace-k7 | | |
-| ackem |
-| dvorak |
-| littlebell |
+| ackem | SysAdmins | Aizen |
+| dvorak | SysAdmins
+| littlebell | SysAdmins
 | dns |
-| dhcp |
+| dhcp | Public | Chopin |
 | RADIUS |
 | SAGE2 |
 | E-Mail |
@@ -30,12 +30,13 @@
 | Sisko |
 | Kirk |
 | Picard |
-| Aizen |
+| Aizen | SysAdmins |
 | Chase |
-| Minecraft |
-| TS3 Server |
+| Minecraft | Public |
+| TS3 Server | Public | Chopin |
 | ACM API |
 | Alexa ACM Skills |
+| iPXE Server| SysAdmins | Deepspace-K7 |
 
 ## Past Services
 
