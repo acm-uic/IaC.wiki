@@ -1,4 +1,4 @@
-Welcome to the IaC wiki!
+Restructuring of ACM/LUG's server infrastructure using Infrastructure as Code(IaC) methodologies.
 
 # Contents
 
